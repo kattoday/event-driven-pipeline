@@ -1,0 +1,15 @@
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Terraform crash logs
+crash.log
+
+# Provider binaries
+.terraform/
+
+# Lambda zip files
+lambda.zip
+
+# Any local test files
+test*.txt
